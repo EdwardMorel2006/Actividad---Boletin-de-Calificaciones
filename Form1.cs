@@ -11,8 +11,8 @@ namespace fjodnfoiwenfowiefn2026
         private const int CantidadPeriodos = 4;
         private const double AsistenciaMinima = 80;
 
-        private readonly List<double> promediosRegistrados = new List<double>();
-        private readonly List<string> asignaturasRegistradas = new List<string>();
+        private List<double> promediosRegistrados = new List<double>();
+        private List<string> asignaturasRegistradas = new List<string>();
         private int cantidadAprobadas;
         private int cantidadRecuperacion;
         private int cantidadReprobadas;
@@ -184,6 +184,7 @@ namespace fjodnfoiwenfowiefn2026
         {
             Close();
         }
+
         // Métodos conservados 
         private void Form1_Load(object sender, EventArgs e) { }
         private void groupBox1_Enter(object sender, EventArgs e) { }
@@ -196,6 +197,5 @@ namespace fjodnfoiwenfowiefn2026
         private void listBox3_SelectedIndexChanged(object sender, EventArgs e) { }
     }
 }
-
 
 
